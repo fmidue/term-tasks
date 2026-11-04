@@ -55,12 +55,12 @@ makeConfig sig = Certain {
     properTerms = 5,
     extraFeedback = True,
     printSolution = True,
-    extraText = Static (M.fromList [
+    extraText = [ Static (M.fromList [
       (English, "Note that the details here differ slightly from those in the Modellierung slides,"
                 ++ " as does the notation regarding parentheses and the specification of multiple arguments."),
       (German, "Beachten Sie, dass die Details hier etwas anders sind als in den Modellierung-Folien,"
                ++ " ebenso die abweichende Notation hinsichtlich Klammerung und Angabe mehrerer Argumente.")]
-    )
+    )]
   }
 }
 
